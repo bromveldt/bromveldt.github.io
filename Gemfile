@@ -42,7 +42,7 @@ gem "ttfunk", "~> 1.8.0"
 gem "unicode-display_width", "~> 2.6.0"
 
 gem "async", "~> 2.46.0"
-gem "pdf-reader", "~> 2.16.0"
+gem "pdf-reader", "~> 2.17.0"
 gem "zeitwerk", "~> 2.8.3"
 
 gem "jekyll-include-cache", "~> 0.3.2"
